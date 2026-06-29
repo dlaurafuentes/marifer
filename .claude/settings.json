@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where magick *)",
+      "Bash(where convert *)",
+      "Bash(where cwebp *)",
+      "Bash(where node *)",
+      "Bash(where python *)",
+      "Bash(python -c \"import PIL; print\\(PIL.__version__\\)\")",
+      "Bash(\"C:\\\\Program Files\\\\ImageMagick-7.1.1-Q16-HDRI\\\\magick.exe\" -version)",
+      "Bash(where magick.exe)"
+    ]
+  }
+}
